@@ -133,7 +133,8 @@ Status below distinguishes **author-reported completion**, **publicly visible re
 - [ ] **Prepare 3-minute live presentation:** explain sphere tracing, Mandelbulb distance estimation, normal estimation, sampling, and a specific line of Rust code.
 - [ ] **Complete GitHub repository and provenance:** commit all source, images, poster source/PDF, and needed assets; add third-party asset credits if applicable; build a meaningful history of your own work. If working in a pair, state who built what.
 
-**Video:** VIDEO_URL_TODO
+**Video:** 
+https://github.com/user-attachments/assets/2caf2d84-c0ad-4554-951b-1a15c1fc7bd4
 
 ### Reproducibility notes for final submission
 
