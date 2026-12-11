@@ -115,24 +115,6 @@ Record `TotalSeconds`. For a more robust comparison, repeat each command at leas
 
 These four scholarly publications/books are the selected academic grounding for the poster and presentation. Explain how each informed the project (fractal rendering, sphere tracing, 3D fractal geometry, and self-similarity). The original texts have not been independently read or bibliographically cross-checked in this update; confirm publication details before final submission.
 
-## Submission checklist and remaining tasks
-
-Status below distinguishes **author-reported completion**, **publicly visible repository structure**, and **files bundled in this source ZIP**. The handout requires the repository itself to contain the deliverables; a file existing locally or in ChatGPT is not the same as committing it to GitHub.
-
-- [x] **Rust demo source + README:** this source package contains `Cargo.toml`, the original ray-tracer modules, `src/fractal.rs`, `src/main.rs`, and build/run instructions.
-- [x] **Verify build and tests:** the project author reports that `cargo build --release` and `cargo test` succeeded on their local computer. This confirms the reported local build/test run, not an independently reproduced fresh clone.
-- [x] **Identify second-half lectures and implementation files:** see **Course lecture connections and source-code map** above.
-- [x] **Produce fractal renders and comparison images:** Mandelbulb, Menger, Julia, zoom sequence, anti-aliasing/shadow/AO before-and-after, and epsilon artifact/fix were shared during project development.
-- [x] **Commit full-resolution PNG files into `outputs/` on GitHub:** the author confirms the images are committed at https://github.com/joseph-u-ko/CS116-3D-Fractals. The public repository shows an `outputs/` folder; individual PNG contents were not independently inspected. The source ZIP does not include those PNGs.
-- [x] **Create and update a draft poster:** the 36 x 24-inch SJSU-inspired PDF and editable PPTX now include measured Mandelbulb timings and hardware details; they were prepared separately and are not bundled here.
-- [ ] **Finalize poster in instructor's official template if required and commit poster PDF/source:** the draft is **not confirmed to use the official instructor template**. The measured-time placeholders have been filled; confirm that the poster cites at least three scholarly references and adapt it to the official template if supplied.
-- [x] **Measure baseline and 16-SPP Mandelbulb performance:** actual wall-clock times, CPU, logical processor count, resolution, epsilon, and zero-triangle geometry are documented above.
-- [ ] **Optional benchmark refinement:** verify Rayon worker count, repeat timing runs, and separately benchmark soft shadows/AO if claiming their individual costs.
-- [x] **Select scholarly references for poster and presentation:** retain Hart, Sandin & Kauffman (1989), Hart (1996), Norton (1982), and Mandelbrot (1982) as the academic publications/books to cite. Before submitting, personally check the original publication details and be prepared to explain their relevance.
-- [ ] **Record narrated 5-minute 1080p MP4:** upload to Canvas, then replace **VIDEO_URL_TODO** below with the link; commit/link any video source assets as required.
-- [ ] **Prepare 3-minute live presentation:** explain sphere tracing, Mandelbulb distance estimation, normal estimation, sampling, and a specific line of Rust code.
-- [ ] **Complete GitHub repository and provenance:** commit all source, images, poster source/PDF, and needed assets; add third-party asset credits if applicable; build a meaningful history of your own work. If working in a pair, state who built what.
-
 **Video:** 
 https://github.com/user-attachments/assets/2caf2d84-c0ad-4554-951b-1a15c1fc7bd4
 
